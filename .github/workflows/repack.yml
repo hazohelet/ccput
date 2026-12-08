@@ -30,7 +30,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: build
+  group: build-${{ inputs.tag || 'nightly' }}
   cancel-in-progress: false
 
 jobs:
